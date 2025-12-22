@@ -1,7 +1,7 @@
 import pandera as pa
 from pandera.typing import Series
 
-class TrainingDataSchema(pa.SchemaModel):
+class TrainingDataSchema(pa.DataFrameModel):
     """
     Pandera schema for validating the Telco Customer Churn training dataset.
     Enforces data types and statistical constraints to ensure data quality.

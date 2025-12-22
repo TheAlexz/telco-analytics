@@ -7,8 +7,27 @@ from src.data_processing import load_and_clean_data
 @pytest.fixture
 def sample_csv(tmp_path):
     """Creates a temporary CSV file for testing."""
+    # Create a DataFrame that matches the TrainingDataSchema
     df = pd.DataFrame({
         'customerID': ['123-ABC', '456-DEF', '789-GHI'],
+        'gender': ['Male', 'Female', 'Male'],
+        'SeniorCitizen': [0, 1, 0],
+        'Partner': ['Yes', 'No', 'Yes'],
+        'Dependents': ['No', 'Yes', 'No'],
+        'tenure': [12, 24, 36],
+        'PhoneService': ['Yes', 'No', 'Yes'],
+        'MultipleLines': ['No', 'No phone service', 'Yes'],
+        'InternetService': ['DSL', 'Fiber optic', 'No'],
+        'OnlineSecurity': ['No', 'Yes', 'No internet service'],
+        'OnlineBackup': ['Yes', 'No', 'No internet service'],
+        'DeviceProtection': ['No', 'Yes', 'No internet service'],
+        'TechSupport': ['Yes', 'No', 'No internet service'],
+        'StreamingTV': ['No', 'Yes', 'No internet service'],
+        'StreamingMovies': ['Yes', 'No', 'No internet service'],
+        'Contract': ['Month-to-month', 'One year', 'Two year'],
+        'PaperlessBilling': ['Yes', 'No', 'Yes'],
+        'PaymentMethod': ['Electronic check', 'Mailed check', 'Bank transfer (automatic)'],
+        'MonthlyCharges': [50.0, 80.0, 20.0],
         'TotalCharges': ['100.5', ' ', '200.0'],  # ' ' should become NaN then filled
         'Churn': ['No', 'Yes', 'No']
     })
