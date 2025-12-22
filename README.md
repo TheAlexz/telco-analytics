@@ -33,12 +33,13 @@ The model's decision-making process was audited using SHAP values. The analysis 
 ## Setup and Usage
 
 ### Prerequisites
-*   Python 3.9+
-*   Virtual Environment (recommended)
+*   Python 3.11+
+*   Poetry (Dependency Manager)
 
 ### Installation
 ```bash
-pip install -r requirements.txt
+pip install poetry
+poetry install
 ```
 
 ### Testing

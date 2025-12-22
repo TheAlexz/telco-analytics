@@ -1,18 +1,23 @@
 import pandas as pd
 import numpy as np
+import pandera as pa
+from pandera.typing import DataFrame
+from .schemas import TrainingDataSchema
 
-def load_and_clean_data(filepath: str) -> pd.DataFrame:
+@pa.check_types
+def load_and_clean_data(filepath: str) -> DataFrame[TrainingDataSchema]:
     """
     Ingests raw Telco data and executes preliminary cleaning procedures.
     
     Handles type conversion for 'TotalCharges' and imputes missing values 
     to ensure data integrity for downstream modeling.
+    Validates output against TrainingDataSchema.
 
     Args:
         filepath (str): Absolute path to the raw CSV dataset.
 
     Returns:
-        pd.DataFrame: Cleaned dataframe ready for feature engineering.
+        DataFrame[TrainingDataSchema]: Cleaned and validated dataframe.
     """
     df = pd.read_csv(filepath)
     

@@ -1,0 +1,33 @@
+[project]
+name = "telco-churn-ai"
+version = "0.1.0"
+description = "End-to-end Telco Churn Prediction System"
+authors = [
+    {name = "AI Engineer",email = "joel.escareno.fdez@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi (>=0.127.0,<0.128.0)",
+    "uvicorn (>=0.40.0,<0.41.0)",
+    "xgboost (>=3.1.2,<4.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "joblib (>=1.5.3,<2.0.0)",
+    "shap (>=0.50.0,<0.51.0)",
+    "pandera (>=0.27.0,<0.28.0)",
+    "mlflow (>=3.8.0,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.2,<10.0.0)",
+    "httpx (>=0.28.1,<0.29.0)",
+    "black (>=25.12.0,<26.0.0)",
+    "isort (>=7.0.0,<8.0.0)"
+]

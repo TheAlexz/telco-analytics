@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+.git
+.gitignore
+.github
+notebooks
+venv
+tests
+htmlcov
+.pytest_cache
+.coverage
