@@ -1,0 +1,22 @@
+artifact_path: file:D:/Projects/telco-analytics/mlruns/1/models/m-bce82b3ecd2542d0809f76f01721b37d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.8.0
+model_id: m-bce82b3ecd2542d0809f76f01721b37d
+model_size_bytes: 1432463
+model_uuid: m-bce82b3ecd2542d0809f76f01721b37d
+prompts: null
+run_id: eaf486e3194346279e2262368002b3cb
+utc_time_created: '2025-12-30 05:34:16.951710'

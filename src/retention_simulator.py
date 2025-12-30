@@ -98,7 +98,7 @@ def run_simulation():
     print(results_df.to_string(index=False))
     
     # Optimal Strategy Selection
-    best_strategy = results_df.loc[results_df['Revenue'].replace('[\$,]', '', regex=True).astype(float).idxmax()]
+    best_strategy = results_df.loc[results_df['Revenue'].replace(r'[$,]', '', regex=True).astype(float).idxmax()]
     print(f"\nOptimal Strategy: {best_strategy['Strategy']}")
 
 if __name__ == "__main__":

@@ -2,4 +2,5 @@ ENGINEERING_PLAN.md
 .pytest_cache
 src/__pycache__
 tests/__pycache__
+local_utils/
 venv
