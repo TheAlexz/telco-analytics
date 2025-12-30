@@ -4,3 +4,5 @@ src/__pycache__
 tests/__pycache__
 local_utils/
 venv
+mlruns/
+models/
